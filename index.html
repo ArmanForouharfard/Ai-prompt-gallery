@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a12">
+  <meta name="description" content="An experimental collection of AI-generated artwork and the prompts behind each creation.">
+  <title>Prompt Gallery — AI Visual Experiments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Prompt Gallery home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>PROMPT<span class="brand-accent">GALLERY</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Discover</a>
+      <a class="nav-link" href="#gallery">Gallery</a>
+      <a class="nav-link" href="#about">About</a>
+    </nav>
+    <a class="header-cta" href="#gallery">Explore collection <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> A PERSONAL AI ART COLLECTION</div>
+        <h1>Ideas become<br><span class="gradient-text">visual worlds.</span></h1>
+        <p class="hero-description">A curated collection of AI-generated experiments, unexpected details, and the prompts that brought them to life.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#gallery">Explore the gallery <span>↗</span></a>
+          <a class="text-link" href="#about">The story behind it <span>→</span></a>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-avatar">AG</div>
+          <div><strong>Created by Arman</strong><span>Independent visual experiments</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Featured AI artwork collage">
+        <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+        <div class="hero-image hero-image-main">
+          <img src="https://images.unsplash.com/photo-1634017839464-5c339ebelea?auto=format&fit=crop&w=1100&q=85" alt="Abstract glowing digital artwork" onerror="this.style.display='none'">
+          <div class="image-fallback fallback-main"></div>
+          <div class="art-label"><span class="live-dot"></span> FEATURED EXPERIMENT <span>№ 001</span></div>
+        </div>
+        <div class="hero-image hero-image-float">
+          <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=85" alt="Colorful abstract digital art">
+          <span class="float-caption">Synthetic / 01</span>
+        </div>
+        <div class="hero-chip"><span class="chip-spark">✳</span> Made with imagination</div>
+      </div>
+      <div class="hero-bottom-line"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 03</span></div>
+    </section>
+
+    <section class="intro-strip section-shell">
+      <div><span class="section-kicker">THE COLLECTION</span><h2>Not just images.<br><span class="muted-heading">Ideas with a visual identity.</span></h2></div>
+      <p>Every creation starts with a thought. Explore the final artwork, discover how it was generated, and reuse the prompt as a starting point for your own experiments.</p>
+    </section>
+
+    <section class="gallery-section section-shell" id="gallery">
+      <div class="section-heading">
+        <div><span class="section-kicker">CURATED VISUALS</span><h2>Explore the <span class="gradient-text">gallery.</span></h2></div>
+        <span class="artwork-count"><strong id="artworkCount">06</strong> ARTWORKS</span>
+      </div>
+      <div class="gallery-toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search artwork or prompt..." aria-label="Search artwork or prompt"><kbd>⌘ K</kbd></label>
+        <div class="filter-list" id="filterList" aria-label="Filter artworks">
+          <button class="filter-button active" data-filter="All">All work <span>06</span></button>
+          <button class="filter-button" data-filter="Surreal">Surreal</button>
+          <button class="filter-button" data-filter="Portrait">Portrait</button>
+          <button class="filter-button" data-filter="Sci-fi">Sci-fi</button>
+          <button class="filter-button" data-filter="Nature">Nature</button>
+        </div>
+      </div>
+      <div class="gallery-grid" id="galleryGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><span>✳</span><h3>No matching artwork</h3><p>Try another search term or category.</p></div>
+    </section>
+
+    <section class="manifesto section-shell" id="about">
+      <div class="manifesto-symbol">✳</div>
+      <div><span class="section-kicker">A NOTE FROM THE CREATOR</span><h2>Curiosity is the<br><span class="gradient-text">creative engine.</span></h2></div>
+      <p>This space documents my exploration of AI-assisted visual creation. It is a growing archive of ideas, experiments, and prompts — not a finished destination, but a studio in progress.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="brand" href="#"><span class="brand-mark"><span></span><span></span><span></span></span><span>PROMPT<span class="brand-accent">GALLERY</span></span></a>
+    <span>© <span id="year"></span> Arman · A personal creative archive</span>
+    <a class="back-top" href="#home">Back to top ↑</a>
+  </footer>
+
+  <dialog class="art-modal" id="artModal">
+    <button class="modal-close" id="modalClose" aria-label="Close artwork details">×</button>
+    <div class="modal-image-wrap"><img id="modalImage" src="" alt=""></div>
+    <div class="modal-content">
+      <span class="section-kicker" id="modalCategory">ARTWORK</span>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-description" id="modalDescription"></p>
+      <div class="prompt-panel">
+        <div class="prompt-panel-heading"><span>✳ THE ORIGINAL PROMPT</span><span id="modalGenerator"></span></div>
+        <p id="modalPrompt"></p>
+        <button class="button button-primary copy-button" id="copyPrompt">Copy prompt <span>▣</span></button>
+      </div>
+      <div class="modal-meta"><span>CREATED <strong id="modalDate"></strong></span><span>TOOL <strong id="modalTool"></strong></span></div>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
