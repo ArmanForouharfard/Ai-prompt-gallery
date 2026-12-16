@@ -1,26 +1,66 @@
-# Prompt Gallery — AI Visual Experiments
+# AI Prompt Gallery
 
-A responsive, dark futuristic gallery concept for showcasing AI-generated artwork and the prompts behind each image.
+A futuristic, responsive gallery for exploring AI-generated artwork and the prompts behind each creation.
+
+**[Live Demo](https://armanforouharfard.github.io/ai-prompt-gallery/)** · **[GitHub Repository](https://github.com/ArmanForouharfard/ai-prompt-gallery)**
+
+## Overview
+
+AI Prompt Gallery brings visual experiments and their prompts together in one place. Browse artwork, explore the details behind each piece, and copy prompts to experiment with your own generations.
 
 ## Features
-- Responsive landing page and artwork gallery
-- Search across titles, categories, descriptions, tools, and prompts
-- Category filters
-- Artwork detail dialog with prompt, generator, date, and copy-to-clipboard action
-- Keyboard-accessible artwork cards and reduced-motion support
-- Data-driven artwork collection in `app.js`
 
-## Run locally
-No build step is required. Open `index.html` in a browser, or use VS Code Live Server.
+- Responsive gallery with a dark, futuristic visual style
+- Search artwork by title, category, description, tool, or prompt
+- Filter artwork by category
+- Open detailed artwork previews
+- View prompt details, generation tool, and creation date
+- Copy prompts to the clipboard
+- Keyboard-accessible interactions and reduced-motion support
 
-## Important customization
-The six artworks and prompts in `app.js` are demonstration content, not your original portfolio. Replace each object's `title`, `category`, `date`, `tool`, `image`, `description`, and `prompt` with your own work. The sample images are remote Unsplash images and require an internet connection.
+## Getting Started
 
-## Structure
-- `index.html` — page structure
-- `styles.css` — visual system and responsive layout
-- `app.js` — gallery data, filters, search, modal, and prompt copying
+No installation or build process is required.
 
-## Next step
-Replace the demo artwork with the original images and verified prompt metadata, then refine the branding and content around your actual collection.
-# Ai-prompt-gallery
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ArmanForouharfard/ai-prompt-gallery.git
+   ```
+2. Open the project folder.
+3. Launch `index.html` in your browser, or use the VS Code Live Server extension.
+
+## Project Structure
+
+```text
+ai-prompt-gallery/
+├── index.html    # Page structure
+├── styles.css    # Styling and responsive layout
+├── app.js        # Artwork data and gallery functionality
+└── README.md
+```
+
+## Customizing the Gallery
+
+The artwork collection is managed in the `artworks` array inside `app.js`.
+
+To add or replace an artwork, update its:
+
+- `title`
+- `category`
+- `date`
+- `tool`
+- `image`
+- `description`
+- `prompt`
+
+Place local images in your project and use their relative paths in the `image` property. The current sample artwork and prompts are demonstration content and can be replaced with your own creations.
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+
+---
+
+Created as a personal project for showcasing AI-generated visual experiments.
