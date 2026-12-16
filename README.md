@@ -2,7 +2,7 @@
 
 A futuristic, responsive gallery for exploring AI-generated artwork and the prompts behind each creation.
 
-**[Live Demo](https://armanforouharfard.github.io/ai-prompt-gallery/)** · **[GitHub Repository](https://github.com/ArmanForouharfard/ai-prompt-gallery)**
+**[Live Demo](https://armanforouharfard.github.io/ai-prompt-gallery/)**
 
 ## Overview
 
