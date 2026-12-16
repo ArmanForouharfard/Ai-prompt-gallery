@@ -2,7 +2,7 @@
 
 > A futuristic, interactive gallery for exploring AI-generated artwork and the prompts behind each creation. Built with pure HTML, CSS, and JavaScript — featuring a dark visual atmosphere with electric violet and cyan accents.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Explore%20Gallery-8B5CF6?style=for-the-badge&logo=github)](https://armanforouharfard.github.io/ai-prompt-gallery/)
+[![Live Demo](https://armanforouharfard.github.io/Ai-prompt-gallery/index.html)
 [![GitHub](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github)](https://github.com/ArmanForouharfard/ai-prompt-gallery)
 [![Made with](https://img.shields.io/badge/Made%20with-HTML%20%7C%20CSS%20%7C%20JS-06B6D4?style=for-the-badge)](#-tech-stack)
 
@@ -66,7 +66,7 @@ Open `index.html` in your browser, or launch the project using the **Live Server
 
 ### 🌐 Live Demo
 
-**[Open AI Prompt Gallery](https://armanforouharfard.github.io/ai-prompt-gallery/)**
+**[Open AI Prompt Gallery](https://armanforouharfard.github.io/Ai-prompt-gallery/index.html)**
 
 ---
 
