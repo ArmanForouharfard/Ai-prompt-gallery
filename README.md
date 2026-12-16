@@ -6,6 +6,10 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github)](https://github.com/ArmanForouharfard/ai-prompt-gallery)
 [![Made with](https://img.shields.io/badge/Made%20with-HTML%20%7C%20CSS%20%7C%20JS-06B6D4?style=for-the-badge)](#-tech-stack)
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-a78bfa?style=for-the-badge&logo=githubpages&logoColor=white)](https://armanforouharfard.github.io/ai-prompt-gallery/)
+[![GitHub](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github)](https://github.com/ArmanForouharfard/ai-prompt-gallery)
+[![Made with](https://img.shields.io/badge/Made%20with-HTML%20%7C%20CSS%20%7C%20JS-06B6D4?style=for-the-badge)](#-tech-stack)
+
 ---
 
 ## 🎨 About the Project
